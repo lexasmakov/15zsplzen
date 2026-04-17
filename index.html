@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="cs">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="15. základní škola Plzeň – Moderní škola, která podporuje děti ve čtení, psaní i vlastním myšlení." />
+  <title>15. základní škola Plzeň – Kde děti rády objevují svět</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <nav>
+    <a class="nav-brand" href="#">
+      <img src="logoFixed.png" alt="Logo 15. ZŠ Plzeň" height="100" width="150">
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="#">Úvod</a></li>
+      <li><a href="#">O nás</a></li>
+      <li><a href="#">Informace</a></li>
+      <li><a href="#">Aktuality</a></li>
+      <li><a href="#">Galerie</a></li>
+      <li><a href="#" class="nav-cta">Kontakt</a></li>
+    </ul>
+
+    <button class="nav-hamburger" id="navHamburger" aria-label="Otevřít menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+  <div class="nav-overlay" id="navOverlay"></div>
+  <section class="hero" style="padding:0;">
+    <img class="hero-bg"
+      src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&q=80&w=1920"
+      alt="Děti ve škole">
+    <div class="hero-overlay"></div>
+    <div class="hero-ring"></div>
+    <div class="hero-ring hero-ring-2"></div>
+
+    <div class="hero-content">
+      <div class="hero-kicker">Základní škola Plzeň</div>
+
+      <h1>
+        Kde děti<br>
+        <em>rády objevují</em><br>
+        svět kolem sebe
+      </h1>
+
+      <p class="hero-sub">
+        Moderní škola, která podporuje děti ve čtení, psaní i vlastním myšlení. Budujeme sebevědomé a zvídavé osobnosti.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#" class="btn-primary-hero">
+          Více informací <i class="bi bi-arrow-right"></i>
+        </a>
+        <a href="#" class="btn-ghost">
+          <i class="bi bi-play-circle"></i> Náš přístup
+        </a>
+      </div>
+
+      <div class="hero-stats">
+        <div>
+          <div class="hero-stat-num">320+</div>
+          <div class="hero-stat-label">žáků každý rok</div>
+        </div>
+        <div>
+          <div class="hero-stat-num">24</div>
+          <div class="hero-stat-label">zkušených pedagogů</div>
+        </div>
+        <div>
+          <div class="hero-stat-num">15 let</div>
+          <div class="hero-stat-label">Montessori tradice</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="about-strip reveal">
+    <div>
+      <div class="section-label">Náš přístup</div>
+      <h2 class="section-title" style="color:white;">Vzdělávání, které vychází z přirozenosti dítěte</h2>
+      <p class="section-desc" style="margin-top:1rem;">
+        Věříme, že každé dítě je přirozeně zvídavé. Naším úkolem je vytvořit prostředí, ve kterém může tuto zvídavost
+        svobodně rozvíjet.
+      </p>
+    </div>
+
+    <div class="about-pillars">
+      <div class="pillar">
+        <div class="pillar-icon">🌱</div>
+        <h4>Samostatnost</h4>
+        <p>Děti si volí vlastní tempo a cestu k poznání.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-icon">🤝</div>
+        <h4>Spolupráce</h4>
+        <p>Věkově smíšené skupiny podporují vzájemné učení.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-icon">🎨</div>
+        <h4>Kreativita</h4>
+        <p>Prostor pro umění, pohyb i praktické dovednosti.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-icon">🌿</div>
+        <h4>Příroda</h4>
+        <p>Pravidelné aktivity venku i lesní pedagogika.</p>
+      </div>
+    </div>
+  </div>
+
+  <section class="activities reveal">
+    <div class="section-label">Co u nás zažijete</div>
+    <h2 class="section-title">Aktivity a projekty</h2>
+    <p class="section-desc">Každý měsíc přinášíme nové příležitosti k učení, tvoření i setkávání.</p>
+
+    <div class="activities-grid">
+      <div class="activity-card">
+        <div class="activity-card-img">
+          <img src="dyne.png" alt="Dýňování"
+            onerror="this.src='https://images.unsplash.com/photo-1508193638397-1c4234db14d8?auto=format&fit=crop&q=80&w=800'">
+        </div>
+        <div class="activity-card-body">
+          <span class="activity-tag">Podzim · Tvoření</span>
+          <h3>Dýňování</h3>
+          <p>Děti si vyrobily vlastní dýňové lucerny, společně pekly dýňové buchty a tvořily podzimní dekorace z
+            přírodnin a barev.</p>
+        </div>
+      </div>
+
+      <div class="activity-card">
+        <div class="activity-card-img">
+          <img src="technika.jpg" alt="Uliční techniky"
+            onerror="this.src='https://images.unsplash.com/photo-1618005198919-d3d4b5a92ead?auto=format&fit=crop&q=80&w=800'">
+        </div>
+        <div class="activity-card-body">
+          <span class="activity-tag">Vevnitř · Výtvarné</span>
+          <h3>Uliční techniky</h3>
+          <p>Venkovní výtvarná dílna – malování na chodník křídami, tvoření přírodních mandal, land-art objektů a
+            společných velkoformátových obrazů.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="news reveal">
+    <div class="section-label">Co se děje</div>
+    <h2 class="section-title">Aktuálně ze školy</h2>
+    <p class="section-desc">Novinky, akce a fotky přímo ze tříd a školního dvora.</p>
+
+    <div class="news-grid">
+      <div class="news-card">
+        <div class="news-card-img">
+          <img src="eko.png" alt="Ekohrátky"
+            onerror="this.src='https://images.unsplash.com/photo-1588072432836-e10032774350?auto=format&fit=crop&q=80&w=800'">
+        </div>
+        <div class="news-card-body">
+          <div class="news-date"><i class="bi bi-calendar3"></i> 15. října 2024</div>
+          <h3>Lesní den Ekohrátky v lesoparku Štruncovy sady – 3.A</h3>
+          <a href="#" class="news-card-more">Číst dál <i class="bi bi-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <div class="news-card">
+        <div class="news-card-img">
+          <img src="soutez.jpg" alt="Výtvarná soutěž"
+            onerror="this.src='https://images.unsplash.com/photo-1602404960977-b61b7a3edfde?auto=format&fit=crop&q=80&w=800'">
+        </div>
+        <div class="news-card-body">
+          <div class="news-date"><i class="bi bi-calendar3"></i> 10. října 2024</div>
+          <h3>Výtvarná soutěž v 5.B</h3>
+          <a href="#" class="news-card-more">Číst dál <i class="bi bi-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <div class="news-card">
+        <div class="news-card-img">
+          <img src="aktualita.jpg" alt="dravci">
+        </div>
+        <div class="news-card-body">
+          <div class="news-date"><i class="bi bi-calendar3"></i> 2. října 2024</div>
+          <h3>Dravci – 4. ročníky</h3>
+          <a href="#" class="news-card-more">Číst dál <i class="bi bi-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-more">
+      <a href="#" class="btn-outline">Všechny aktuality <i class="bi bi-arrow-right"></i></a>
+    </div>
+  </section>
+
+  <section class="team reveal">
+    <div style="text-align:center;">
+      <div class="section-label" style="justify-content:center;">Tým</div>
+      <h2 class="section-title">Lidé za školou</h2>
+      <p class="section-desc" style="margin:0.5rem auto 0; max-width:480px;">Zkušení pedagogové, kteří milují svou práci
+        a věří v potenciál každého dítěte.</p>
+    </div>
+
+    <div class="team-grid">
+      <div class="team-card">
+        <div class="team-img-wrap">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=400"
+            alt="Tereza Kovářová">
+        </div>
+        <h4>Tereza Kovářová</h4>
+        <div class="team-role">Ředitelka</div>
+        <div class="team-socials">
+          <a href="#"><i class="bi bi-facebook"></i></a>
+          <a href="#"><i class="bi bi-instagram"></i></a>
+          <a href="#"><i class="bi bi-envelope"></i></a>
+        </div>
+      </div>
+
+      <div class="team-card">
+        <div class="team-img-wrap">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=400"
+            alt="Adam Král">
+        </div>
+        <h4>Adam Král</h4>
+        <div class="team-role">Učitel 1. stupně</div>
+        <div class="team-socials">
+          <a href="#"><i class="bi bi-facebook"></i></a>
+          <a href="#"><i class="bi bi-instagram"></i></a>
+          <a href="#"><i class="bi bi-envelope"></i></a>
+        </div>
+      </div>
+
+      <div class="team-card">
+        <div class="team-img-wrap">
+          <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&q=80&w=400"
+            alt="David Šimek">
+        </div>
+        <h4>David Šimek</h4>
+        <div class="team-role">Učitel 2. stupně</div>
+        <div class="team-socials">
+          <a href="#"><i class="bi bi-facebook"></i></a>
+          <a href="#"><i class="bi bi-instagram"></i></a>
+          <a href="#"><i class="bi bi-envelope"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="gallery reveal">
+    <div class="section-label">Naše momenty</div>
+    <h2 class="section-title">Galerie</h2>
+    <p class="section-desc">Záběry ze školního života, výletů i každodenních chvil.</p>
+
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="priroda.jpg" alt="Děti v přírodě"
+          onerror="this.src='https://images.unsplash.com/photo-1472162072942-cd5147eb3902?auto=format&fit=crop&q=80&w=1200'">
+        <div class="gallery-overlay">
+          <div class="gallery-overlay-icon"><i class="bi bi-zoom-in"></i></div>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="priroda2.jpg" alt="Děti na mostě"
+          onerror="this.src='https://images.unsplash.com/photo-1519340241574-2cec6aef0c01?auto=format&fit=crop&q=80&w=800'">
+        <div class="gallery-overlay">
+          <div class="gallery-overlay-icon"><i class="bi bi-zoom-in"></i></div>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&q=80&w=800"
+          alt="Třída">
+        <div class="gallery-overlay">
+          <div class="gallery-overlay-icon"><i class="bi bi-zoom-in"></i></div>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="priroda3.jpg" alt="Skupinová fotka"
+          onerror="this.src='https://images.unsplash.com/photo-1491975474562-1f4e30bc9468?auto=format&fit=crop&q=80&w=800'">
+        <div class="gallery-overlay">
+          <div class="gallery-overlay-icon"><i class="bi bi-zoom-in"></i></div>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="aktualita.jpg" alt="Výuka venku">
+        <div class="gallery-overlay">
+          <div class="gallery-overlay-icon"><i class="bi bi-zoom-in"></i></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-more">
+      <a href="#" class="btn-outline">Celá galerie <i class="bi bi-arrow-right"></i></a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-top">
+
+      <div>
+        <h2>15. základní škola Plzeň</h2>
+        <p style="font-size:0.8rem;color:rgba(255,255,255,0.35);margin-top:0.2rem;">Základní škola · Skvrňany</p>
+        <p class="footer-tagline">
+          Moderní základní škola, která podporuje děti ve čtení, psaní a objevování svých schopností, a pomáhá budovat
+          sebevědomou a silnou osobnost.
+        </p>
+        <div class="footer-social">
+          <a href="#"><i class="bi bi-facebook"></i></a>
+          <a href="#"><i class="bi bi-instagram"></i></a>
+          <a href="#"><i class="bi bi-twitter-x"></i></a>
+          <a href="#"><i class="bi bi-whatsapp"></i></a>
+        </div>
+        <div style="margin-top: 1.5rem;">
+          <img src="logo_pilsen.png" alt="Město Plzeň" height="40">
+        </div>
+      </div>
+
+      <div>
+        <h5>Kontakt</h5>
+        <ul class="footer-contact-list">
+          <li>
+            <i class="bi bi-geo-alt-fill"></i>
+            <span>Terezie Brzkové 863,<br>Skvrňany, 318 00 Plzeň 3</span>
+          </li>
+          <li>
+            <i class="bi bi-envelope-fill"></i>
+            <a href="mailto:pavelkovas@zs15plzen-edu.cz">pavelkovas@zs15plzen-edu.cz</a>
+          </li>
+          <li>
+            <i class="bi bi-telephone-fill"></i>
+            <span>+420 378 027 351</span>
+          </li>
+          <li>
+            <i class="bi bi-telephone-fill"></i>
+            <span>+420 123 456 789</span>
+          </li>
+        </ul>
+      </div>
+
+      <div>
+        <h5>Navigace</h5>
+        <ul class="footer-links">
+          <li><a href="#">Úvod</a></li>
+          <li><a href="#">O nás</a></li>
+          <li><a href="#">Informace o škole</a></li>
+          <li><a href="#">Aktuality</a></li>
+          <li><a href="#">Galerie</a></li>
+          <li><a href="#">Kontakt</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2025 15. základní škola Plzeň · Všechna práva vyhrazena</span>
+      <span>
+        <a href="#">Ochrana osobních údajů</a> &nbsp;·&nbsp;
+        <a href="#">Cookies</a>
+      </span>
+    </div>
+  </footer>
+
+  <script>
+    // Scroll-reveal: fade in sections as they enter viewport
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    // Navbar background intensity on scroll
+    const nav = document.querySelector('nav');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 60) {
+        nav.style.background = 'rgba(251, 247, 240, 0.96)';
+        nav.style.boxShadow = '0 2px 16px rgba(44, 30, 18, 0.08)';
+      } else {
+        nav.style.background = 'rgba(251, 247, 240, 0.82)';
+        nav.style.boxShadow = 'none';
+      }
+    });
+
+    // Mobile hamburger menu
+    const hamburger = document.getElementById('navHamburger');
+    const navLinks = document.querySelector('.nav-links');
+    const navOverlay = document.getElementById('navOverlay');
+
+    function toggleMenu() {
+      const isOpen = hamburger.classList.toggle('active');
+      navLinks.classList.toggle('active');
+      navOverlay.classList.toggle('active');
+      document.body.style.overflow = isOpen ? 'hidden' : '';
+      hamburger.setAttribute('aria-label', isOpen ? 'Zavřít menu' : 'Otevřít menu');
+    }
+
+    function closeMenu() {
+      hamburger.classList.remove('active');
+      navLinks.classList.remove('active');
+      navOverlay.classList.remove('active');
+      document.body.style.overflow = '';
+      hamburger.setAttribute('aria-label', 'Otevřít menu');
+    }
+
+    hamburger.addEventListener('click', toggleMenu);
+    navOverlay.addEventListener('click', closeMenu);
+
+    // Close menu when a link is clicked
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', closeMenu);
+    });
+
+    // Close menu if window is resized past mobile breakpoint
+    window.addEventListener('resize', () => {
+      if (window.innerWidth > 900) closeMenu();
+    });
+  </script>
+</body>
+
+</html>
